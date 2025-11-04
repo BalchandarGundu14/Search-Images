@@ -1,0 +1,97 @@
+/* --- Global Styles --- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; /* small padding for mobile comfort */
+  box-sizing: border-box;
+}
+
+
+/* --- Container --- */
+.image-search-container {
+  width: 100%;
+  max-width: 1200px;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+/* --- Heading --- */
+.image-search-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #ffb347, #ffcc33);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* --- Search Input --- */
+.image-search-container input {
+  width: 60%;
+  max-width: 500px;
+  padding: 14px 18px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.image-search-container input:focus {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+/* --- Image Gallery Grid --- */
+.image-gallery {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+  justify-items: center;
+}
+
+/* --- Individual Images --- */
+.image-gallery img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.image-gallery img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* --- Animation for Fade-In --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  .image-search-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .image-search-container input {
+    width: 80%;
+  }
+
+  .image-gallery img {
+    height: 180px;
+  }
+}
